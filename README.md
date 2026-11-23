@@ -1,35 +1,34 @@
-# Hi, I'm Rutul Patel! 👋
+# Hi, I'm Rutul Patel 👋
 
-## 💻 About Me
-I'm a **Healthcare Informatics** graduate student with a background in **MBBS** and a passion for **data analytics, SQL, Tableau, and health informatics**. My goal is to bridge the gap between healthcare and technology by leveraging data-driven solutions for better decision-making and patient outcomes.
+Physician (MBBS) turned health informatics builder. I work at the point where clinical care meets data: making sure the care that's delivered is documented, coded, and billed correctly, and building the tools that catch it when it isn't.
 
-## 🚀 Skills & Technologies
-- **Programming & Data**: Python (Pandas, NumPy), SQL (MySQL, Azure SQL)
-- **Data Visualization**: Tableau, Power BI
-- **Healthcare Tech**: Electronic Health Records (EHR), HL7, FHIR
-- **Tools**: Excel, SAS, Git, Docker
+- 🏥 **Project Coordinator, Nursing Home Department** at Essen Health Care (Bronx, NY)
+- 🎓 **M.S. Health Informatics**, Sacred Heart University
+- 🩺 **MBBS**, Government Medical College, Surat
 
-## 📂 Featured Projects
-🔹 **[Telepathology vs. Traditional Pathology](https://github.com/)** – Analyzing AI-assisted pathology for early cancer detection.  
-🔹 **[Healthcare Analytics Dashboard](https://github.com/)** – Built an interactive Power BI dashboard for patient outcome analysis.  
-🔹 **[SQL for Healthcare](https://github.com/)** – SQL queries to extract insights from healthcare datasets.  
+## 🔧 What I build at work
+- **HCC / ICD-10 coding validation & audit tooling**: workflows that check diagnoses against documentation before claims go out
+- **Billing reconciliation**: matching services delivered against services billed to surface missed revenue (care management, advance care planning)
+- **ADT / CarePort roster reconciliation**: keeping hospital admission/discharge feeds aligned with facility rosters
+- **KPI dashboards & reporting**: facility- and provider-level performance reporting for a multi-facility nursing home program
 
-## 📚 Current Learning
-- Advanced **Data Science** applications in healthcare
-- Improving **ML & AI** skills for medical imaging & diagnostics
-- Expanding **Cloud & DevOps** knowledge (Azure, Docker)
+## 🛠️ Side projects
+- **[Commonplace](https://read.rxlab.uk)**: a personal daily-reading web app (Vercel + Supabase)
+- **Second brain**: a pipeline that distills exported AI chat history into a searchable Supabase insight store, mirrored to Obsidian
+- **Spotify album-art LED panel** *(in progress)*: 64×64 LED matrix driven by a Raspberry Pi that shows what's playing
+- **[Portfolio](https://patelr31.github.io)**: my resume and project showcase
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/patelr31) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:patelr31@mail.sacredheart.edu) 
+## 💡 Interested in
+LLMs for clinical documentation and coding, value-based care analytics, and tools that close the gap between care delivered and care captured.
 
-## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Plex](https://img.shields.io/badge/plex-%23E5A00D.svg?style=for-the-badge&logo=plex&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC)
+## 💻 Stack
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-## 📊 GitHub Stats:
+**Healthcare data:** EHR workflows · ICD-10-CM / HCC · HL7 · FHIR
+
+## 🌐 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/patelr31) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:patelr31@mail.sacredheart.edu)
+
+## 📊 GitHub Stats
 ![](https://github-readme-stats.vercel.app/api?username=patelr31&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=patelr31&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=patelr31&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=patelr31&icon=0&color=0)](https://visitcount.itsvg.in)
-
