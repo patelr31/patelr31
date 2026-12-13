@@ -12,8 +12,21 @@ Physician (MBBS) turned health informatics builder. I work at the point where cl
 - **ADT / CarePort roster reconciliation**: keeping hospital admission/discharge feeds aligned with facility rosters
 - **KPI dashboards & reporting**: facility- and provider-level performance reporting for a multi-facility nursing home program
 
+## 🚀 Live projects
+Small tools aimed at real gaps in healthcare, each built hackathon-style and deployed:
+
+| Project | What it does |
+|---|---|
+| **[Denial Co-pilot](https://github.com/patelr31/denial-copilot)** · [live](https://denial-copilot.vercel.app) | Turns claim denial codes (e.g. `CO-197 N54`) into a plain-English explanation, liability, next step, deadline and a draft appeal |
+| **[Discharge Gap Checker](https://github.com/patelr31/discharge-gap)** · [live](https://discharge-gap.vercel.app) | Flags what a hospital discharge summary left out that a nursing facility needs, with callback questions for the hospital |
+| **[DecodeMyBill](https://github.com/patelr31/decodemybill)** · [live](https://decodemybill.vercel.app) | Explains a medical bill line by line, compares charges with 2026 Medicare rates and drafts a dispute letter; runs entirely in the browser |
+| **[Medicaid Renewal Buddy](https://github.com/patelr31/medicaid-buddy)** · [live](https://medicaid-buddy.vercel.app) | Helps New York Medicaid members check the 2027 work requirement, exceptions and renewal timing, with every rule sourced |
+| **[CivicFeed](https://github.com/patelr31/civicfeed)** · [live](https://civicfeed-six.vercel.app) | Turns a federal rulemaking docket into a briefing: campaigns, themes, disagreements and verified quotes |
+| **[Sprain or Fracture?](https://github.com/patelr31/sprain-check)** · [live](https://patelr31.github.io/sprain-check/) | Guided ankle, foot and knee self-check built on the Ottawa Rules |
+
 ## 🛠️ Side projects
-- **[Commonplace](https://read.rxlab.uk)**: a personal daily-reading web app (Vercel + Supabase)
+- **AI workspace lab**: a personal multi-agent setup where Claude Code and Antigravity build and review code through GitHub issues and branches
+- **Daily newspaper**: an automated, scheduled personal paper plus a daily NYC events and hackathons email
 - **Second brain**: a pipeline that distills exported AI chat history into a searchable Supabase insight store, mirrored to Obsidian
 - **Spotify album-art LED panel** *(in progress)*: 64×64 LED matrix driven by a Raspberry Pi that shows what's playing
 - **[Portfolio](https://patelr31.github.io)**: my resume and project showcase
